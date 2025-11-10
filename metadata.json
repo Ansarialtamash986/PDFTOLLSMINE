@@ -1,0 +1,7 @@
+{
+  "name": "PDFTools - Online PDF Utilities",
+  "description": "A complete suite of online PDF tools. Merge, split, compress, convert, and extract text from your PDF files directly in your browser. Fast, secure, and easy to use.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
